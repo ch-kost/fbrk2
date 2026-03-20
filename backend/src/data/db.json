@@ -1,0 +1,96 @@
+{
+  "counters": {
+    "users": 5,
+    "products": 3
+  },
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@example.com",
+      "first_name": "Admin",
+      "last_name": "Root",
+      "passwordHash": "$2b$10$ws3Xz04YABR2699RLrt2UOMYmhRW1jmz4xlbaw9EP4PA7dt4SZYqC",
+      "role": "admin",
+      "isBlocked": false,
+      "createdAt": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "email": "seller@example.com",
+      "first_name": "Sally",
+      "last_name": "Seller",
+      "passwordHash": "$2b$10$ws3Xz04YABR2699RLrt2UOMYmhRW1jmz4xlbaw9EP4PA7dt4SZYqC",
+      "role": "seller",
+      "isBlocked": false,
+      "createdAt": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "email": "user@example.com",
+      "first_name": "Uma",
+      "last_name": "User",
+      "passwordHash": "$2b$10$ws3Xz04YABR2699RLrt2UOMYmhRW1jmz4xlbaw9EP4PA7dt4SZYqC",
+      "role": "user",
+      "isBlocked": false,
+      "createdAt": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "email": "blocked@example.com",
+      "first_name": "Boris",
+      "last_name": "Blocked",
+      "passwordHash": "$2b$10$ws3Xz04YABR2699RLrt2UOMYmhRW1jmz4xlbaw9EP4PA7dt4SZYqC",
+      "role": "user",
+      "isBlocked": true,
+      "createdAt": "2026-03-20T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "email": "admin2@example.com",
+      "first_name": "Alice",
+      "last_name": "Admin",
+      "passwordHash": "$2b$10$ws3Xz04YABR2699RLrt2UOMYmhRW1jmz4xlbaw9EP4PA7dt4SZYqC",
+      "role": "admin",
+      "isBlocked": false,
+      "createdAt": "2026-03-20T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": " Lenovo IdeaPad",
+      "category": "electronics",
+      "description": "еп45н",
+      "price": 65000,
+      "createdBy": "2",
+      "createdAt": "2026-03-20T00:00:00.000Z",
+      "updatedAt": "2026-03-20T14:27:18.122Z"
+    },
+    {
+      "id": "3",
+      "title": "132435",
+      "category": "че",
+      "description": "п",
+      "price": 1234,
+      "createdBy": "1",
+      "createdAt": "2026-03-20T14:26:36.397Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1IiwiZW1haWwiOiJhZG1pbjJAZXhhbXBsZS5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzQwMTY2MjQsImV4cCI6MTc3NDYyMTQyNH0.9SOmJIuem-hjFSBg-BvflaMCP6CWrPrkrUtO1mBfJKk",
+      "userId": "5",
+      "createdAt": "2026-03-20T14:23:44.661Z"
+    },
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZW1haWwiOiJhZG1pbkBleGFtcGxlLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc3NDAxNjc2NCwiZXhwIjoxNzc0NjIxNTY0fQ.bpRLlPwybeJrz0_sUfjCI8sAhPpxlT13tOJZDtF95JY",
+      "userId": "1",
+      "createdAt": "2026-03-20T14:26:04.034Z"
+    },
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiZW1haWwiOiJ1c2VyQGV4YW1wbGUuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzQwMTY4NTgsImV4cCI6MTc3NDYyMTY1OH0.KLWRwp77UUT2V6eWycGDCm5TYG1S50BJbaJuChXUqpU",
+      "userId": "3",
+      "createdAt": "2026-03-20T14:27:38.721Z"
+    }
+  ]
+}
